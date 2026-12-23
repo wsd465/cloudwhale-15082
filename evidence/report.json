@@ -1,0 +1,3605 @@
+{
+  "title": "云鲸航程",
+  "fixedHz": 60,
+  "score": 100,
+  "passed": true,
+  "cases": [
+    {
+      "id": "A",
+      "title": "同一风铃只记一次",
+      "score": 40,
+      "passed": true,
+      "expected": "首铃处连续接触至少 30 帧，计数保持 1，云门关闭。",
+      "actual": "连续接触 43 帧；触发 1 次，计数 1，脚底高度 389。",
+      "errors": [],
+      "inputs": [
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          49
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          43
+        ],
+        [
+          0,
+          41
+        ]
+      ],
+      "steps": 165,
+      "log": [
+        {
+          "step": 12,
+          "mask": 0,
+          "events": [
+            "jump"
+          ],
+          "tick": 12,
+          "x": 236.2,
+          "footY": 479.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 60,
+          "mask": 0,
+          "events": [],
+          "tick": 60,
+          "x": 508.2,
+          "footY": 435.79,
+          "surface": -1,
+          "airborne": true,
+          "vy": 583.17,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 64,
+          "mask": 0,
+          "events": [
+            "land"
+          ],
+          "tick": 64,
+          "x": 527.47,
+          "footY": 474.18,
+          "surface": 1,
+          "airborne": false,
+          "vy": 0,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 81,
+          "mask": 0,
+          "events": [
+            "jump"
+          ],
+          "tick": 81,
+          "x": 586.87,
+          "footY": 440.83,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 120,
+          "mask": 0,
+          "events": [],
+          "tick": 120,
+          "x": 807.87,
+          "footY": 325.46,
+          "surface": -1,
+          "airborne": true,
+          "vy": 338.67,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 123,
+          "mask": 1,
+          "events": [
+            "bell0"
+          ],
+          "tick": 123,
+          "x": 824.87,
+          "footY": 345.11,
+          "surface": -1,
+          "airborne": true,
+          "vy": 420.17,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 129,
+          "mask": 1,
+          "events": [
+            "land",
+            "anchor"
+          ],
+          "tick": 129,
+          "x": 850.37,
+          "footY": 389,
+          "surface": 2,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 2
+        }
+      ],
+      "screenshot": "A.png"
+    },
+    {
+      "id": "B",
+      "title": "三铃开门，结算一次",
+      "score": 40,
+      "passed": true,
+      "expected": "依次拾取三铃，落在终点才结算。再等 120 帧，胜利事件仍只有一次。",
+      "actual": "经过 12 个落点，风铃状态 1 → 3 → 7。第 859 帧抵港，胜利事件 1 次，落空 0 次。",
+      "errors": [],
+      "inputs": [
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          49
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          43
+        ],
+        [
+          0,
+          41
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          40
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          0,
+          28
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          0,
+          23
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          0,
+          86
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          51
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          120
+        ]
+      ],
+      "steps": 979,
+      "log": [
+        {
+          "step": 12,
+          "mask": 0,
+          "events": [
+            "jump"
+          ],
+          "tick": 12,
+          "x": 236.2,
+          "footY": 479.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 60,
+          "mask": 0,
+          "events": [],
+          "tick": 60,
+          "x": 508.2,
+          "footY": 435.79,
+          "surface": -1,
+          "airborne": true,
+          "vy": 583.17,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 64,
+          "mask": 0,
+          "events": [
+            "land"
+          ],
+          "tick": 64,
+          "x": 527.47,
+          "footY": 474.18,
+          "surface": 1,
+          "airborne": false,
+          "vy": 0,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 81,
+          "mask": 0,
+          "events": [
+            "jump"
+          ],
+          "tick": 81,
+          "x": 586.87,
+          "footY": 440.83,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 120,
+          "mask": 0,
+          "events": [],
+          "tick": 120,
+          "x": 807.87,
+          "footY": 325.46,
+          "surface": -1,
+          "airborne": true,
+          "vy": 338.67,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 123,
+          "mask": 1,
+          "events": [
+            "bell0"
+          ],
+          "tick": 123,
+          "x": 824.87,
+          "footY": 345.11,
+          "surface": -1,
+          "airborne": true,
+          "vy": 420.17,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 129,
+          "mask": 1,
+          "events": [
+            "land",
+            "anchor"
+          ],
+          "tick": 129,
+          "x": 850.37,
+          "footY": 389,
+          "surface": 2,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 2
+        },
+        {
+          "step": 177,
+          "mask": 1,
+          "events": [
+            "jump"
+          ],
+          "tick": 177,
+          "x": 905.87,
+          "footY": 376.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 3
+        },
+        {
+          "step": 180,
+          "mask": 1,
+          "events": [],
+          "tick": 180,
+          "x": 922.87,
+          "footY": 343.66,
+          "surface": -1,
+          "airborne": true,
+          "vy": -639.33,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 3
+        },
+        {
+          "step": 230,
+          "mask": 1,
+          "events": [
+            "land"
+          ],
+          "tick": 230,
+          "x": 1158.03,
+          "footY": 378.87,
+          "surface": 3,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 3
+        },
+        {
+          "step": 240,
+          "mask": 1,
+          "events": [],
+          "tick": 240,
+          "x": 1198.9,
+          "footY": 390.02,
+          "surface": 3,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 3
+        },
+        {
+          "step": 242,
+          "mask": 1,
+          "events": [
+            "jump"
+          ],
+          "tick": 242,
+          "x": 1210.23,
+          "footY": 380.68,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 4
+        },
+        {
+          "step": 294,
+          "mask": 1,
+          "events": [
+            "land"
+          ],
+          "tick": 294,
+          "x": 1451.07,
+          "footY": 374.17,
+          "surface": 4,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 4
+        },
+        {
+          "step": 300,
+          "mask": 1,
+          "events": [],
+          "tick": 300,
+          "x": 1469.27,
+          "footY": 361.34,
+          "surface": 4,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 4
+        },
+        {
+          "step": 306,
+          "mask": 1,
+          "events": [
+            "jump"
+          ],
+          "tick": 306,
+          "x": 1503.27,
+          "footY": 336.58,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 5
+        },
+        {
+          "step": 353,
+          "mask": 3,
+          "events": [
+            "bell1"
+          ],
+          "tick": 353,
+          "x": 1744.1,
+          "footY": 282.66,
+          "surface": -1,
+          "airborne": true,
+          "vy": 556,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 5
+        },
+        {
+          "step": 359,
+          "mask": 3,
+          "events": [
+            "land",
+            "anchor"
+          ],
+          "tick": 359,
+          "x": 1744.1,
+          "footY": 339,
+          "surface": 5,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 5
+        },
+        {
+          "step": 360,
+          "mask": 3,
+          "events": [],
+          "tick": 360,
+          "x": 1744.1,
+          "footY": 339,
+          "surface": 5,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 5
+        },
+        {
+          "step": 386,
+          "mask": 3,
+          "events": [
+            "jump"
+          ],
+          "tick": 386,
+          "x": 1796.3,
+          "footY": 326.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 6
+        },
+        {
+          "step": 420,
+          "mask": 3,
+          "events": [],
+          "tick": 420,
+          "x": 1988.97,
+          "footY": 187.92,
+          "surface": -1,
+          "airborne": true,
+          "vy": 202.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 6
+        },
+        {
+          "step": 446,
+          "mask": 3,
+          "events": [
+            "land"
+          ],
+          "tick": 446,
+          "x": 2042.8,
+          "footY": 429.73,
+          "surface": 6,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 6
+        },
+        {
+          "step": 458,
+          "mask": 3,
+          "events": [
+            "jump"
+          ],
+          "tick": 458,
+          "x": 2095,
+          "footY": 441.89,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 7
+        },
+        {
+          "step": 480,
+          "mask": 3,
+          "events": [],
+          "tick": 480,
+          "x": 2219.67,
+          "footY": 292.14,
+          "surface": -1,
+          "airborne": true,
+          "vy": -123.17,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 7
+        },
+        {
+          "step": 511,
+          "mask": 3,
+          "events": [
+            "land"
+          ],
+          "tick": 511,
+          "x": 2341.5,
+          "footY": 452.15,
+          "surface": 7,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 7
+        },
+        {
+          "step": 537,
+          "mask": 3,
+          "events": [
+            "jump"
+          ],
+          "tick": 537,
+          "x": 2393.7,
+          "footY": 411.46,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 8
+        },
+        {
+          "step": 540,
+          "mask": 3,
+          "events": [],
+          "tick": 540,
+          "x": 2410.7,
+          "footY": 378.13,
+          "surface": -1,
+          "airborne": true,
+          "vy": -639.33,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 8
+        },
+        {
+          "step": 569,
+          "mask": 3,
+          "events": [
+            "land"
+          ],
+          "tick": 569,
+          "x": 2575.03,
+          "footY": 264.93,
+          "surface": 8,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 8
+        },
+        {
+          "step": 573,
+          "mask": 7,
+          "events": [
+            "bell2"
+          ],
+          "tick": 573,
+          "x": 2597.7,
+          "footY": 270.24,
+          "surface": 8,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 8
+        },
+        {
+          "step": 594,
+          "mask": 7,
+          "events": [
+            "jump"
+          ],
+          "tick": 594,
+          "x": 2677.03,
+          "footY": 297.06,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 9
+        },
+        {
+          "step": 600,
+          "mask": 7,
+          "events": [],
+          "tick": 600,
+          "x": 2711.03,
+          "footY": 234.48,
+          "surface": -1,
+          "airborne": true,
+          "vy": -557.83,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 9
+        },
+        {
+          "step": 655,
+          "mask": 7,
+          "events": [
+            "land",
+            "anchor"
+          ],
+          "tick": 655,
+          "x": 2917.87,
+          "footY": 413,
+          "surface": 9,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 9
+        },
+        {
+          "step": 660,
+          "mask": 7,
+          "events": [],
+          "tick": 660,
+          "x": 2930.87,
+          "footY": 413,
+          "surface": 9,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 9
+        },
+        {
+          "step": 667,
+          "mask": 7,
+          "events": [
+            "jump"
+          ],
+          "tick": 667,
+          "x": 2970.07,
+          "footY": 400.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 10
+        },
+        {
+          "step": 720,
+          "mask": 7,
+          "events": [],
+          "tick": 720,
+          "x": 3199.57,
+          "footY": 412.17,
+          "surface": -1,
+          "airborne": true,
+          "vy": 719,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 10
+        },
+        {
+          "step": 727,
+          "mask": 7,
+          "events": [
+            "land"
+          ],
+          "tick": 727,
+          "x": 3199.57,
+          "footY": 498.89,
+          "surface": 10,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 10
+        },
+        {
+          "step": 780,
+          "mask": 7,
+          "events": [],
+          "tick": 780,
+          "x": 3199.57,
+          "footY": 419.96,
+          "surface": 10,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 10
+        },
+        {
+          "step": 807,
+          "mask": 7,
+          "events": [
+            "jump"
+          ],
+          "tick": 807,
+          "x": 3285.77,
+          "footY": 344.72,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 840,
+          "mask": 7,
+          "events": [],
+          "tick": 840,
+          "x": 3472.77,
+          "footY": 202.27,
+          "surface": -1,
+          "airborne": true,
+          "vy": 175.67,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 859,
+          "mask": 7,
+          "events": [
+            "land",
+            "win"
+          ],
+          "tick": 859,
+          "x": 3579.87,
+          "footY": 335,
+          "surface": 11,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": true,
+          "settlements": 1,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 900,
+          "mask": 7,
+          "events": [],
+          "tick": 859,
+          "x": 3579.87,
+          "footY": 335,
+          "surface": 11,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": true,
+          "settlements": 1,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 960,
+          "mask": 7,
+          "events": [],
+          "tick": 859,
+          "x": 3579.87,
+          "footY": 335,
+          "surface": 11,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": true,
+          "settlements": 1,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        }
+      ],
+      "screenshot": "B.png"
+    },
+    {
+      "id": "C",
+      "title": "另一次航程与重开",
+      "score": 20,
+      "passed": true,
+      "expected": "延迟 86 帧出发，再次通关。按 R 后位置、速度、风铃、存档、计时和结算全部复位。",
+      "actual": "第 883 帧通关。重开后坐标 (184, 492)，风铃 0，计时 0，结算 0。",
+      "errors": [],
+      "inputs": [
+        [
+          0,
+          86
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          51
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          42
+        ],
+        [
+          0,
+          42
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          0,
+          41
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          40
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          0,
+          26
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          37
+        ],
+        [
+          0,
+          23
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          37
+        ],
+        [
+          0,
+          22
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          52
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "steps": 908,
+      "log": [
+        {
+          "step": 60,
+          "mask": 0,
+          "events": [],
+          "tick": 60,
+          "x": 184,
+          "footY": 492,
+          "surface": 0,
+          "airborne": false,
+          "vy": 0,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 0
+        },
+        {
+          "step": 98,
+          "mask": 0,
+          "events": [
+            "jump"
+          ],
+          "tick": 98,
+          "x": 236.2,
+          "footY": 479.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 120,
+          "mask": 0,
+          "events": [],
+          "tick": 120,
+          "x": 360.87,
+          "footY": 330.23,
+          "surface": -1,
+          "airborne": true,
+          "vy": -123.17,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 142,
+          "mask": 0,
+          "events": [
+            "land"
+          ],
+          "tick": 142,
+          "x": 485.53,
+          "footY": 396.01,
+          "surface": 1,
+          "airborne": false,
+          "vy": 0,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 168,
+          "mask": 0,
+          "events": [
+            "jump"
+          ],
+          "tick": 168,
+          "x": 593.2,
+          "footY": 397.68,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 180,
+          "mask": 0,
+          "events": [],
+          "tick": 180,
+          "x": 661.2,
+          "footY": 288.83,
+          "surface": -1,
+          "airborne": true,
+          "vy": -394.83,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 215,
+          "mask": 1,
+          "events": [
+            "bell0"
+          ],
+          "tick": 215,
+          "x": 851.03,
+          "footY": 343.76,
+          "surface": -1,
+          "airborne": true,
+          "vy": 556,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 220,
+          "mask": 1,
+          "events": [
+            "land",
+            "anchor"
+          ],
+          "tick": 220,
+          "x": 856.7,
+          "footY": 389,
+          "surface": 2,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 2
+        },
+        {
+          "step": 240,
+          "mask": 1,
+          "events": [],
+          "tick": 240,
+          "x": 856.7,
+          "footY": 389,
+          "surface": 2,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 2
+        },
+        {
+          "step": 264,
+          "mask": 1,
+          "events": [
+            "jump"
+          ],
+          "tick": 264,
+          "x": 908.9,
+          "footY": 376.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 3
+        },
+        {
+          "step": 300,
+          "mask": 1,
+          "events": [],
+          "tick": 300,
+          "x": 1112.9,
+          "footY": 246.04,
+          "surface": -1,
+          "airborne": true,
+          "vy": 257.17,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 3
+        },
+        {
+          "step": 326,
+          "mask": 1,
+          "events": [
+            "land"
+          ],
+          "tick": 326,
+          "x": 1155.4,
+          "footY": 505.98,
+          "surface": 3,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 3
+        },
+        {
+          "step": 356,
+          "mask": 1,
+          "events": [
+            "jump"
+          ],
+          "tick": 356,
+          "x": 1207.6,
+          "footY": 473.97,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 4
+        },
+        {
+          "step": 360,
+          "mask": 1,
+          "events": [],
+          "tick": 360,
+          "x": 1230.27,
+          "footY": 430.44,
+          "surface": -1,
+          "airborne": true,
+          "vy": -612.17,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 4
+        },
+        {
+          "step": 392,
+          "mask": 1,
+          "events": [
+            "land"
+          ],
+          "tick": 392,
+          "x": 1411.6,
+          "footY": 341.33,
+          "surface": 4,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 4
+        },
+        {
+          "step": 415,
+          "mask": 1,
+          "events": [
+            "jump"
+          ],
+          "tick": 415,
+          "x": 1502.27,
+          "footY": 377.65,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 5
+        },
+        {
+          "step": 420,
+          "mask": 1,
+          "events": [],
+          "tick": 420,
+          "x": 1530.6,
+          "footY": 324.37,
+          "surface": -1,
+          "airborne": true,
+          "vy": -585,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 5
+        },
+        {
+          "step": 457,
+          "mask": 3,
+          "events": [
+            "bell1"
+          ],
+          "tick": 457,
+          "x": 1734.6,
+          "footY": 281.92,
+          "surface": -1,
+          "airborne": true,
+          "vy": 420.17,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 5
+        },
+        {
+          "step": 464,
+          "mask": 3,
+          "events": [
+            "land",
+            "anchor"
+          ],
+          "tick": 464,
+          "x": 1743.1,
+          "footY": 339,
+          "surface": 5,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 5
+        },
+        {
+          "step": 480,
+          "mask": 3,
+          "events": [],
+          "tick": 480,
+          "x": 1743.97,
+          "footY": 339,
+          "surface": 5,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 5
+        },
+        {
+          "step": 491,
+          "mask": 3,
+          "events": [
+            "jump"
+          ],
+          "tick": 491,
+          "x": 1795.3,
+          "footY": 326.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 6
+        },
+        {
+          "step": 540,
+          "mask": 3,
+          "events": [],
+          "tick": 540,
+          "x": 2041.8,
+          "footY": 292.96,
+          "surface": -1,
+          "airborne": true,
+          "vy": 610.33,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 6
+        },
+        {
+          "step": 547,
+          "mask": 3,
+          "events": [
+            "land"
+          ],
+          "tick": 547,
+          "x": 2041.8,
+          "footY": 375.75,
+          "surface": 6,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 6
+        },
+        {
+          "step": 559,
+          "mask": 3,
+          "events": [
+            "jump"
+          ],
+          "tick": 559,
+          "x": 2094,
+          "footY": 341.02,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 7
+        },
+        {
+          "step": 600,
+          "mask": 3,
+          "events": [],
+          "tick": 600,
+          "x": 2324.63,
+          "footY": 238.29,
+          "surface": -1,
+          "airborne": true,
+          "vy": 393,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 7
+        },
+        {
+          "step": 607,
+          "mask": 3,
+          "events": [
+            "land"
+          ],
+          "tick": 607,
+          "x": 2340.5,
+          "footY": 289.77,
+          "surface": 7,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 7
+        },
+        {
+          "step": 620,
+          "mask": 3,
+          "events": [
+            "jump"
+          ],
+          "tick": 620,
+          "x": 2392.7,
+          "footY": 267.68,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 8
+        },
+        {
+          "step": 660,
+          "mask": 3,
+          "events": [],
+          "tick": 660,
+          "x": 2615.97,
+          "footY": 158.4,
+          "surface": -1,
+          "airborne": true,
+          "vy": 365.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 8
+        },
+        {
+          "step": 676,
+          "mask": 7,
+          "events": [
+            "bell2"
+          ],
+          "tick": 676,
+          "x": 2627.87,
+          "footY": 317.53,
+          "surface": -1,
+          "airborne": true,
+          "vy": 800.5,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 8
+        },
+        {
+          "step": 680,
+          "mask": 7,
+          "events": [
+            "land"
+          ],
+          "tick": 680,
+          "x": 2627.87,
+          "footY": 362.56,
+          "surface": 8,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 8
+        },
+        {
+          "step": 692,
+          "mask": 7,
+          "events": [
+            "jump"
+          ],
+          "tick": 692,
+          "x": 2680.07,
+          "footY": 327.15,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 9
+        },
+        {
+          "step": 720,
+          "mask": 7,
+          "events": [],
+          "tick": 720,
+          "x": 2838.73,
+          "footY": 174.58,
+          "surface": -1,
+          "airborne": true,
+          "vy": 39.83,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 9
+        },
+        {
+          "step": 751,
+          "mask": 7,
+          "events": [
+            "land",
+            "anchor"
+          ],
+          "tick": 751,
+          "x": 2915.23,
+          "footY": 413,
+          "surface": 9,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 9
+        },
+        {
+          "step": 763,
+          "mask": 7,
+          "events": [
+            "jump"
+          ],
+          "tick": 763,
+          "x": 2967.43,
+          "footY": 400.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 10
+        },
+        {
+          "step": 780,
+          "mask": 7,
+          "events": [],
+          "tick": 780,
+          "x": 3063.77,
+          "footY": 266.02,
+          "surface": -1,
+          "airborne": true,
+          "vy": -259,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 10
+        },
+        {
+          "step": 811,
+          "mask": 7,
+          "events": [
+            "land"
+          ],
+          "tick": 811,
+          "x": 3196.93,
+          "footY": 348.58,
+          "surface": 10,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 10
+        },
+        {
+          "step": 828,
+          "mask": 7,
+          "events": [
+            "jump"
+          ],
+          "tick": 828,
+          "x": 3277.47,
+          "footY": 309.25,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 840,
+          "mask": 7,
+          "events": [],
+          "tick": 840,
+          "x": 3345.47,
+          "footY": 200.4,
+          "surface": -1,
+          "airborne": true,
+          "vy": -394.83,
+          "bells": 3,
+          "open": true,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 883,
+          "mask": 7,
+          "events": [
+            "land",
+            "win"
+          ],
+          "tick": 883,
+          "x": 3585.73,
+          "footY": 335,
+          "surface": 11,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": true,
+          "settlements": 1,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 900,
+          "mask": 7,
+          "events": [],
+          "tick": 883,
+          "x": 3585.73,
+          "footY": 335,
+          "surface": 11,
+          "airborne": false,
+          "vy": 0,
+          "bells": 3,
+          "open": true,
+          "won": true,
+          "settlements": 1,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 908,
+          "mask": 0,
+          "events": [
+            "restart"
+          ],
+          "tick": 0,
+          "x": 184,
+          "footY": 492,
+          "surface": 0,
+          "airborne": false,
+          "vy": 0,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 0
+        }
+      ],
+      "screenshot": "C.png"
+    }
+  ],
+  "supplemental": [
+    {
+      "title": "绕过第三铃，抵达云门后仍不结算",
+      "passed": true,
+      "inputs": [
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          49
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          43
+        ],
+        [
+          0,
+          41
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          40
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          0,
+          28
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          62
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          0,
+          86
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          51
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          120
+        ]
+      ],
+      "actual": {
+        "tick": 978,
+        "x": 3588.67,
+        "footY": 335,
+        "surface": 11,
+        "airborne": false,
+        "vy": 0,
+        "bells": 2,
+        "mask": 3,
+        "open": false,
+        "won": false,
+        "settlements": 0,
+        "falls": 0,
+        "checkpoint": 9,
+        "jumps": 11
+      },
+      "errors": [],
+      "log": [
+        {
+          "step": 12,
+          "mask": 0,
+          "events": [
+            "jump"
+          ],
+          "tick": 12,
+          "x": 236.2,
+          "footY": 479.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 60,
+          "mask": 0,
+          "events": [],
+          "tick": 60,
+          "x": 508.2,
+          "footY": 435.79,
+          "surface": -1,
+          "airborne": true,
+          "vy": 583.17,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 64,
+          "mask": 0,
+          "events": [
+            "land"
+          ],
+          "tick": 64,
+          "x": 527.47,
+          "footY": 474.18,
+          "surface": 1,
+          "airborne": false,
+          "vy": 0,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 81,
+          "mask": 0,
+          "events": [
+            "jump"
+          ],
+          "tick": 81,
+          "x": 586.87,
+          "footY": 440.83,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 120,
+          "mask": 0,
+          "events": [],
+          "tick": 120,
+          "x": 807.87,
+          "footY": 325.46,
+          "surface": -1,
+          "airborne": true,
+          "vy": 338.67,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 123,
+          "mask": 1,
+          "events": [
+            "bell0"
+          ],
+          "tick": 123,
+          "x": 824.87,
+          "footY": 345.11,
+          "surface": -1,
+          "airborne": true,
+          "vy": 420.17,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 129,
+          "mask": 1,
+          "events": [
+            "land",
+            "anchor"
+          ],
+          "tick": 129,
+          "x": 850.37,
+          "footY": 389,
+          "surface": 2,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 2
+        },
+        {
+          "step": 177,
+          "mask": 1,
+          "events": [
+            "jump"
+          ],
+          "tick": 177,
+          "x": 905.87,
+          "footY": 376.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 3
+        },
+        {
+          "step": 180,
+          "mask": 1,
+          "events": [],
+          "tick": 180,
+          "x": 922.87,
+          "footY": 343.66,
+          "surface": -1,
+          "airborne": true,
+          "vy": -639.33,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 3
+        },
+        {
+          "step": 230,
+          "mask": 1,
+          "events": [
+            "land"
+          ],
+          "tick": 230,
+          "x": 1158.03,
+          "footY": 378.87,
+          "surface": 3,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 3
+        },
+        {
+          "step": 240,
+          "mask": 1,
+          "events": [],
+          "tick": 240,
+          "x": 1198.9,
+          "footY": 390.02,
+          "surface": 3,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 3
+        },
+        {
+          "step": 242,
+          "mask": 1,
+          "events": [
+            "jump"
+          ],
+          "tick": 242,
+          "x": 1210.23,
+          "footY": 380.68,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 4
+        },
+        {
+          "step": 294,
+          "mask": 1,
+          "events": [
+            "land"
+          ],
+          "tick": 294,
+          "x": 1451.07,
+          "footY": 374.17,
+          "surface": 4,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 4
+        },
+        {
+          "step": 300,
+          "mask": 1,
+          "events": [],
+          "tick": 300,
+          "x": 1469.27,
+          "footY": 361.34,
+          "surface": 4,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 4
+        },
+        {
+          "step": 306,
+          "mask": 1,
+          "events": [
+            "jump"
+          ],
+          "tick": 306,
+          "x": 1503.27,
+          "footY": 336.58,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 5
+        },
+        {
+          "step": 353,
+          "mask": 3,
+          "events": [
+            "bell1"
+          ],
+          "tick": 353,
+          "x": 1744.1,
+          "footY": 282.66,
+          "surface": -1,
+          "airborne": true,
+          "vy": 556,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 5
+        },
+        {
+          "step": 359,
+          "mask": 3,
+          "events": [
+            "land",
+            "anchor"
+          ],
+          "tick": 359,
+          "x": 1744.1,
+          "footY": 339,
+          "surface": 5,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 5
+        },
+        {
+          "step": 360,
+          "mask": 3,
+          "events": [],
+          "tick": 360,
+          "x": 1744.1,
+          "footY": 339,
+          "surface": 5,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 5
+        },
+        {
+          "step": 386,
+          "mask": 3,
+          "events": [
+            "jump"
+          ],
+          "tick": 386,
+          "x": 1796.3,
+          "footY": 326.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 6
+        },
+        {
+          "step": 420,
+          "mask": 3,
+          "events": [],
+          "tick": 420,
+          "x": 1988.97,
+          "footY": 187.92,
+          "surface": -1,
+          "airborne": true,
+          "vy": 202.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 6
+        },
+        {
+          "step": 446,
+          "mask": 3,
+          "events": [
+            "land"
+          ],
+          "tick": 446,
+          "x": 2042.8,
+          "footY": 429.73,
+          "surface": 6,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 6
+        },
+        {
+          "step": 458,
+          "mask": 3,
+          "events": [
+            "jump"
+          ],
+          "tick": 458,
+          "x": 2095,
+          "footY": 441.89,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 7
+        },
+        {
+          "step": 480,
+          "mask": 3,
+          "events": [],
+          "tick": 480,
+          "x": 2219.67,
+          "footY": 292.14,
+          "surface": -1,
+          "airborne": true,
+          "vy": -123.17,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 7
+        },
+        {
+          "step": 511,
+          "mask": 3,
+          "events": [
+            "land"
+          ],
+          "tick": 511,
+          "x": 2341.5,
+          "footY": 452.15,
+          "surface": 7,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 7
+        },
+        {
+          "step": 537,
+          "mask": 3,
+          "events": [
+            "jump"
+          ],
+          "tick": 537,
+          "x": 2393.7,
+          "footY": 411.46,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 8
+        },
+        {
+          "step": 540,
+          "mask": 3,
+          "events": [],
+          "tick": 540,
+          "x": 2410.7,
+          "footY": 378.13,
+          "surface": -1,
+          "airborne": true,
+          "vy": -639.33,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 8
+        },
+        {
+          "step": 569,
+          "mask": 3,
+          "events": [
+            "land"
+          ],
+          "tick": 569,
+          "x": 2563.13,
+          "footY": 264.93,
+          "surface": 8,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 8
+        },
+        {
+          "step": 574,
+          "mask": 3,
+          "events": [
+            "jump"
+          ],
+          "tick": 574,
+          "x": 2565.63,
+          "footY": 259.69,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 9
+        },
+        {
+          "step": 600,
+          "mask": 3,
+          "events": [],
+          "tick": 600,
+          "x": 2692.57,
+          "footY": 106.25,
+          "surface": -1,
+          "airborne": true,
+          "vy": -14.5,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 5,
+          "jumps": 9
+        },
+        {
+          "step": 637,
+          "mask": 3,
+          "events": [
+            "land",
+            "anchor"
+          ],
+          "tick": 637,
+          "x": 2901.67,
+          "footY": 413,
+          "surface": 9,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 9
+        },
+        {
+          "step": 660,
+          "mask": 3,
+          "events": [],
+          "tick": 660,
+          "x": 2932.37,
+          "footY": 413,
+          "surface": 9,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 9
+        },
+        {
+          "step": 666,
+          "mask": 3,
+          "events": [
+            "jump"
+          ],
+          "tick": 666,
+          "x": 2966.37,
+          "footY": 400.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 10
+        },
+        {
+          "step": 720,
+          "mask": 3,
+          "events": [],
+          "tick": 720,
+          "x": 3195.87,
+          "footY": 424.61,
+          "surface": -1,
+          "airborne": true,
+          "vy": 746.17,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 10
+        },
+        {
+          "step": 726,
+          "mask": 3,
+          "events": [
+            "land"
+          ],
+          "tick": 726,
+          "x": 3195.87,
+          "footY": 498.98,
+          "surface": 10,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 10
+        },
+        {
+          "step": 780,
+          "mask": 3,
+          "events": [],
+          "tick": 780,
+          "x": 3195.87,
+          "footY": 419.96,
+          "surface": 10,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 10
+        },
+        {
+          "step": 806,
+          "mask": 3,
+          "events": [
+            "jump"
+          ],
+          "tick": 806,
+          "x": 3282.07,
+          "footY": 346.84,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 840,
+          "mask": 3,
+          "events": [],
+          "tick": 840,
+          "x": 3474.73,
+          "footY": 207.77,
+          "surface": -1,
+          "airborne": true,
+          "vy": 202.83,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 858,
+          "mask": 3,
+          "events": [
+            "land"
+          ],
+          "tick": 858,
+          "x": 3576.17,
+          "footY": 335,
+          "surface": 11,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 900,
+          "mask": 3,
+          "events": [],
+          "tick": 900,
+          "x": 3588.67,
+          "footY": 335,
+          "surface": 11,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 901,
+          "mask": 3,
+          "events": [
+            "locked"
+          ],
+          "tick": 901,
+          "x": 3588.67,
+          "footY": 335,
+          "surface": 11,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 960,
+          "mask": 3,
+          "events": [],
+          "tick": 960,
+          "x": 3588.67,
+          "footY": 335,
+          "surface": 11,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        },
+        {
+          "step": 961,
+          "mask": 3,
+          "events": [
+            "locked"
+          ],
+          "tick": 961,
+          "x": 3588.67,
+          "footY": 335,
+          "surface": 11,
+          "airborne": false,
+          "vy": 0,
+          "bells": 2,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 9,
+          "jumps": 11
+        }
+      ]
+    },
+    {
+      "title": "站在云鲸背上完整起伏一周期",
+      "passed": true,
+      "inputs": [
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          49
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          216
+        ]
+      ],
+      "actual": {
+        "tick": 285,
+        "x": 534.67,
+        "footY": 468.45,
+        "surface": 1,
+        "airborne": false,
+        "vy": 0,
+        "bells": 0,
+        "mask": 0,
+        "open": false,
+        "won": false,
+        "settlements": 0,
+        "falls": 0,
+        "checkpoint": 0,
+        "jumps": 1
+      },
+      "errors": [],
+      "log": [
+        {
+          "step": 12,
+          "mask": 0,
+          "events": [
+            "jump"
+          ],
+          "tick": 12,
+          "x": 236.2,
+          "footY": 479.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 60,
+          "mask": 0,
+          "events": [],
+          "tick": 60,
+          "x": 508.2,
+          "footY": 435.79,
+          "surface": -1,
+          "airborne": true,
+          "vy": 583.17,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 64,
+          "mask": 0,
+          "events": [
+            "land"
+          ],
+          "tick": 64,
+          "x": 527.47,
+          "footY": 474.18,
+          "surface": 1,
+          "airborne": false,
+          "vy": 0,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 120,
+          "mask": 0,
+          "events": [],
+          "tick": 120,
+          "x": 534.67,
+          "footY": 404.98,
+          "surface": 1,
+          "airborne": false,
+          "vy": 0,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 180,
+          "mask": 0,
+          "events": [],
+          "tick": 180,
+          "x": 534.67,
+          "footY": 423.24,
+          "surface": 1,
+          "airborne": false,
+          "vy": 0,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 240,
+          "mask": 0,
+          "events": [],
+          "tick": 240,
+          "x": 534.67,
+          "footY": 490.23,
+          "surface": 1,
+          "airborne": false,
+          "vy": 0,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        }
+      ]
+    },
+    {
+      "title": "带着首铃落空，回到第一停靠岛",
+      "passed": true,
+      "inputs": [
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          49
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          43
+        ],
+        [
+          0,
+          41
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          0,
+          80
+        ]
+      ],
+      "actual": {
+        "tick": 272,
+        "x": 852,
+        "footY": 389,
+        "surface": 2,
+        "airborne": false,
+        "vy": 0,
+        "bells": 1,
+        "mask": 1,
+        "open": false,
+        "won": false,
+        "settlements": 0,
+        "falls": 1,
+        "checkpoint": 2,
+        "jumps": 2
+      },
+      "errors": [],
+      "log": [
+        {
+          "step": 12,
+          "mask": 0,
+          "events": [
+            "jump"
+          ],
+          "tick": 12,
+          "x": 236.2,
+          "footY": 479.99,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 60,
+          "mask": 0,
+          "events": [],
+          "tick": 60,
+          "x": 508.2,
+          "footY": 435.79,
+          "surface": -1,
+          "airborne": true,
+          "vy": 583.17,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 64,
+          "mask": 0,
+          "events": [
+            "land"
+          ],
+          "tick": 64,
+          "x": 527.47,
+          "footY": 474.18,
+          "surface": 1,
+          "airborne": false,
+          "vy": 0,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 1
+        },
+        {
+          "step": 81,
+          "mask": 0,
+          "events": [
+            "jump"
+          ],
+          "tick": 81,
+          "x": 586.87,
+          "footY": 440.83,
+          "surface": -1,
+          "airborne": true,
+          "vy": -720.83,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 120,
+          "mask": 0,
+          "events": [],
+          "tick": 120,
+          "x": 807.87,
+          "footY": 325.46,
+          "surface": -1,
+          "airborne": true,
+          "vy": 338.67,
+          "bells": 0,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 123,
+          "mask": 1,
+          "events": [
+            "bell0"
+          ],
+          "tick": 123,
+          "x": 824.87,
+          "footY": 345.11,
+          "surface": -1,
+          "airborne": true,
+          "vy": 420.17,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 0,
+          "jumps": 2
+        },
+        {
+          "step": 129,
+          "mask": 1,
+          "events": [
+            "land",
+            "anchor"
+          ],
+          "tick": 129,
+          "x": 850.37,
+          "footY": 389,
+          "surface": 2,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 2
+        },
+        {
+          "step": 180,
+          "mask": 1,
+          "events": [],
+          "tick": 180,
+          "x": 922.87,
+          "footY": 389,
+          "surface": 2,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 0,
+          "checkpoint": 2,
+          "jumps": 2
+        },
+        {
+          "step": 229,
+          "mask": 1,
+          "events": [
+            "fall"
+          ],
+          "tick": 229,
+          "x": 852,
+          "footY": 389,
+          "surface": 2,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 1,
+          "checkpoint": 2,
+          "jumps": 2
+        },
+        {
+          "step": 240,
+          "mask": 1,
+          "events": [],
+          "tick": 240,
+          "x": 852,
+          "footY": 389,
+          "surface": 2,
+          "airborne": false,
+          "vy": 0,
+          "bells": 1,
+          "open": false,
+          "won": false,
+          "settlements": 0,
+          "falls": 1,
+          "checkpoint": 2,
+          "jumps": 2
+        }
+      ]
+    }
+  ]
+}
