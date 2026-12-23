@@ -2,7 +2,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f5eb;color:#153f52;font:16px/1.65 "Microsoft YaHei",sans-serif}main{width:min(1120px,94%);margin:auto;padding:36px 0}h1{margin:0;font-size:34px}header,section{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}small{font-weight:bold;letter-spacing:3px}button,a{color:#143f50;font:inherit;font-weight:bold}button{cursor:pointer;padding:9px 21px;border:2px solid #153f52;border-radius:28px;background:#ffcd66;margin-right:8px}button:hover{background:#ffe9b7}#status{font-size:24px;font-weight:bold}article{border-top:2px solid #aecac4;padding:22px 0;margin-top:16px}h2{font-size:21px;margin:0}img{width:100%;border-radius:12px;display:block;margin:10px 0}figure{margin:0;flex:1 1 360px}section>div{flex:1 1 420px}pre{overflow:auto;padding:14px;background:#123c4e;color:#fff5d6;border-radius:12px;font-size:14px;max-height:400px}summary{cursor:pointer}b{color:#187454}.fail{color:#b03d21}p{margin:8px 0}footer{margin-top:20px}
 </style></head>
-<body><main><header><div><small>CLOUDWHALE　/　QA</small><h1>云鲸航程 · 验收回放</h1></div><a href="../reference/">进入游戏 ↗</a></header>
+<body><main><header><div><small>CLOUDWHALE　/　QA</small><h1>云鲸航程 · 验收回放</h1></div><a href="../reference/index.html">进入游戏 ↗</a></header>
 <p>按固定的 60 Hz 输入驱动参考成品的规则模块。每组从新航程开始，截图可单独保存。三项全部通过才算验收通过。</p>
 <header><div id="status" role="status">运行中…</div><div><button id="run">重新运行</button><button id="save">导出 JSON</button></div></header><div id="cases"></div>
 <footer>输入位相加可组合动作。1 向左，2 向右，4 跳跃，8 重开，0 松开。每段记录为 [按键值, 持续帧数]。坐标从左上角起算，脚底接触面编号为 −1 时表示腾空。</footer></main>
